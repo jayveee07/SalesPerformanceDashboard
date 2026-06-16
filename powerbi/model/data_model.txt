@@ -1,0 +1,81 @@
+// ============================================================
+// Sales Performance Dashboard - Star Schema Data Model
+// ============================================================
+//
+//                +--------------+
+//                |   Dim_Date   |<----+
+//                +--------------+     |
+//                     ^               |
+//                     |               |
+//                +----+----+     +----+----+
+//                |Fact_Sales|---->|Dim_Store|
+//                +----+----+     +---------+
+//                     |
+//                +----+----+
+//                |Fact_Returns|
+//                +-----------+
+//                |           |
+//                v           v
+//          +---------+  +-----------+
+//          |Dim_Product| |Dim_Customer|
+//          +---------+  +-----------+
+//
+// ============================================================
+// TABLE DESCRIPTIONS
+// ============================================================
+//
+// Dim_Date (Date Dimension)
+//   - DateKey (INT, PK, yyyyMMdd format)
+//   - FullDate, Year, Quarter, QuarterName, Month, MonthName, etc.
+//   - Grain: 1 row per day
+//
+// Dim_Product (Product Dimension)
+//   - ProductID (INT, PK, Identity)
+//   - ProductName, Category, SubCategory, Brand, UnitPrice, CostPrice
+//   - Grain: 1 row per product SKU
+//
+// Dim_Customer (Customer Dimension)
+//   - CustomerID (INT, PK, Identity)
+//   - Name, Email, Phone, Gender, DOB, City, State, Country
+//   - Grain: 1 row per customer
+//
+// Dim_Store (Store/Region Dimension)
+//   - StoreID (INT, PK, Identity)
+//   - StoreName, StoreType, City, State, Region, Country
+//   - Grain: 1 row per store location
+//
+// Fact_Sales (Sales Fact)
+//   - SalesID (BIGINT, PK, Identity)
+//   - OrderDateKey (FK->Dim_Date), CustomerID (FK), ProductID (FK), StoreID (FK)
+//   - OrderID, Quantity, UnitPrice, Discount, TotalAmount, ProfitAmount
+//   - Grain: 1 row per line item per order
+//
+// Fact_Returns (Returns Fact)
+//   - ReturnID (BIGINT, PK, Identity)
+//   - SalesID (FK->Fact_Sales), ReturnDateKey (FK->Dim_Date)
+//   - ReturnReason, RefundAmount, ReturnQuantity
+//   - Grain: 1 row per returned item
+//
+// ============================================================
+// RELATIONSHIPS
+// ============================================================
+//
+// Fact_Sales[OrderDateKey] -> Dim_Date[DateKey]   (Many-1, Single Direction)
+// Fact_Sales[CustomerID]   -> Dim_Customer[CustomerID] (Many-1, Single Direction)
+// Fact_Sales[ProductID]    -> Dim_Product[ProductID]   (Many-1, Single Direction)
+// Fact_Sales[StoreID]      -> Dim_Store[StoreID]       (Many-1, Single Direction)
+// Fact_Sales[SalesID]      -> Fact_Returns[SalesID]    (1-1, Single Direction)
+// Fact_Returns[ReturnDateKey] -> Dim_Date[DateKey]     (Many-1, Single Direction)
+//
+// ============================================================
+// MEASURE GROUPS (Calculated Tables for model organization)
+// ============================================================
+//
+// Time Intelligence (2 tables):
+//   - Calendar: VAR StartDate = MIN(Fact_Sales[OrderDateKey]),
+//               VAR EndDate = MAX(Fact_Sales[OrderDateKey])
+//               = CALENDAR(StartDate, EndDate)
+//
+// What-If Parameters:
+//   - Profit Margin Target: GENERATESERIES(0.00, 0.50, 0.05)
+//   - Top N Products: GENERATESERIES(1, 50, 1)

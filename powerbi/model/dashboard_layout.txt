@@ -1,0 +1,93 @@
+// ============================================================
+// Sales Performance Dashboard - Page Layout Reference
+// ============================================================
+// Design: Clean, professional (white bg, blue accents)
+// Font: Segoe UI, 10pt body, 14pt headers
+// ============================================================
+
+// ============================================================
+// PAGE 1: EXECUTIVE SUMMARY
+// ============================================================
+// Header: Company Logo | "SALES PERFORMANCE DASHBOARD" | Date Range Slicer
+//
+// Row 1 - KPI Cards (6 across):
+//   [Total Revenue]  [Total Profit]  [Profit Margin]  [Total Orders]  [Avg Order Value]  [YoY Growth]
+//   Each card: KPI value top, label below, sparkline or indicator arrow
+//
+// Row 2 - Left (60%): Monthly Revenue & Profit Trend (Line & Clustered Column)
+//   X: Month-Year | Y1: Revenue (column) | Y2: Profit Margin % (line)
+//
+// Row 2 - Right (40%): Revenue by Category (Donut Chart)
+//
+// Row 3 - Left (50%): Top 10 Products by Revenue (Horizontal Bar)
+// Row 3 - Right (50%): Revenue by Region (Map)
+//
+// Slicers: Year (dropdown), Region (dropdown), Category (dropdown)
+
+// ============================================================
+// PAGE 2: PRODUCT ANALYSIS
+// ============================================================
+// Header: "PRODUCT ANALYSIS"
+//
+// Row 1 - KPI Cards (4 across):
+//   [Total Products]  [Active Products]  [Avg Selling Price]  [Return Rate]
+//
+// Row 2 - Left (35%): Category Revenue Breakdown (Treemap)
+//   Hierarchy: Category -> SubCategory -> Product
+//
+// Row 2 - Middle (35%): Top 10 Products (Table/Matrix)
+//   ProductName, Category, UnitsSold, Revenue, Profit, Margin%
+//
+// Row 2 - Right (30%): Category Performance (Clustered Bar)
+//   Categories on Y, Revenue & Profit on X
+//
+// Row 3 - Full width: Product Performance Matrix (Scatter)
+//   X: Units Sold | Y: Profit Margin % | Size: Revenue | Color: Category
+//
+// Slicers: Category (list), SubCategory (list)
+
+// ============================================================
+// PAGE 3: REGIONAL ANALYSIS
+// ============================================================
+// Header: "REGIONAL ANALYSIS"
+//
+// Row 1 - KPI Cards (4 across):
+//   [Total Revenue]  [Total Stores]  [Revenue per Store]  [Avg Order Value by Region]
+//
+// Row 2 - Left (50%): US Map (Filled Map by State)
+//   Color shade = Revenue, tooltip shows Revenue, Orders, Customers
+//
+// Row 2 - Right (50%): Regional Performance (Stacked Bar)
+//   X: Revenue | Y: Region | Breakdown: State
+//
+// Row 3 - Left (60%): Store Performance Matrix (Table)
+//   StoreName, City, State, Revenue, Orders, Profit, Margin%, Ranking
+//   Conditional formatting on Profit Margin (green/red)
+//
+// Row 3 - Right (40%): Region Revenue Trend (Line Chart)
+//   X: Month-Year | Y: Revenue | Legend: Region
+//
+// Slicers: Region (dropdown), State (dropdown)
+
+// ============================================================
+// PAGE 4: CUSTOMER ANALYSIS
+// ============================================================
+// Header: "CUSTOMER ANALYSIS"
+//
+// Row 1 - KPI Cards (5 across):
+//   [Total Customers]  [New Customers]  [Repeat Rate]  [Avg Order Value]  [CLV]
+//
+// Row 2 - Left (40%): Customer Segment Breakdown (Donut)
+//   Segments: VIP, Loyal, Regular, New
+//
+// Row 2 - Middle (30%): Top 10 Customers (Table)
+//   CustomerName, TotalOrders, TotalSpent, AvgOrderValue, LastOrder, Tier
+//
+// Row 2 - Right (30%): Customer Distribution by State (Bar)
+//
+// Row 3 - Full width: RFM Analysis (Scatter)
+//   X: Recency | Y: Monetary | Size: Frequency | Color: Tier
+//   Quadrant lines at median values
+//
+// Slicers: CustomerSegment (dropdown), State (dropdown), Tier (dropdown)
+// Drillthrough: Customer Detail (top 10 customer row -> detail page)

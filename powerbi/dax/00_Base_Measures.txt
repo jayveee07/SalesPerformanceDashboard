@@ -1,0 +1,56 @@
+// ============================================================
+// Sales Performance Dashboard - DAX Measures (Tabular Model)
+// ============================================================
+
+-- ============================================================
+-- BASE MEASURES (Used by all pages)
+-- ============================================================
+
+Total Revenue = SUM(Fact_Sales[TotalAmount])
+
+Total Cost = SUM(Fact_Sales[CostAmount])
+
+Total Profit = SUM(Fact_Sales[ProfitAmount])
+
+Total Orders = DISTINCTCOUNT(Fact_Sales[OrderID])
+
+Total Customers = DISTINCTCOUNT(Fact_Sales[CustomerID])
+
+Total Units Sold = SUM(Fact_Sales[Quantity])
+
+Avg Order Value = DIVIDE([Total Revenue], [Total Orders])
+
+Profit Margin % = DIVIDE([Total Profit], [Total Revenue], 0)
+
+Revenue per Customer = DIVIDE([Total Revenue], [Total Customers])
+
+-- ============================================================
+-- TIME INTELLIGENCE MEASURES
+-- ============================================================
+
+Revenue PY = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(Dim_Date[FullDate]))
+
+Revenue YoY % = DIVIDE([Total Revenue] - [Revenue PY], [Revenue PY], 0)
+
+Revenue MTD = TOTALMTD([Total Revenue], Dim_Date[FullDate])
+
+Revenue QTD = TOTALQTD([Total Revenue], Dim_Date[FullDate])
+
+Revenue YTD = TOTALYTD([Total Revenue], Dim_Date[FullDate])
+
+Profit PY = CALCULATE([Total Profit], SAMEPERIODLASTYEAR(Dim_Date[FullDate]))
+
+Profit YoY % = DIVIDE([Total Profit] - [Profit PY], [Profit PY], 0)
+
+Orders PY = CALCULATE([Total Orders], SAMEPERIODLASTYEAR(Dim_Date[FullDate]))
+
+Orders YoY % = DIVIDE([Total Orders] - [Orders PY], [Orders PY], 0)
+
+-- Rolling 12 Months
+Revenue Rolling 12M = CALCULATE([Total Revenue],
+    DATESINPERIOD(Dim_Date[FullDate], MAX(Dim_Date[FullDate]), -12, MONTH)
+)
+
+Profit Rolling 12M = CALCULATE([Total Profit],
+    DATESINPERIOD(Dim_Date[FullDate], MAX(Dim_Date[FullDate]), -12, MONTH)
+)

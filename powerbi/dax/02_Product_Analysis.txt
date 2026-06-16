@@ -1,0 +1,50 @@
+// ============================================================
+// Product Analysis Page Measures
+// ============================================================
+
+-- Product KPIs
+Total Products = COUNTROWS(Dim_Product)
+
+Active Products = CALCULATE([Total Products], Fact_Sales)
+
+Products with Returns = CALCULATE(DISTINCTCOUNT(Fact_Returns[SalesID]),
+    Fact_Returns[ReturnStatus] = "Approved"
+)
+
+Return Rate = DIVIDE([Products with Returns], [Total Products], 0)
+
+-- Product Ranking
+Product Revenue Rank = RANKX(ALL(Dim_Product), [Total Revenue], , DESC, Dense)
+
+Product Profit Rank = RANKX(ALL(Dim_Product), [Total Profit], , DESC, Dense)
+
+-- Category Performance
+Category Revenue = SUMMARIZE(
+    Dim_Product,
+    Dim_Product[Category],
+    "Revenue", [Total Revenue],
+    "Profit", [Total Profit],
+    "Orders", [Total Orders],
+    "Units Sold", [Total Units Sold],
+    "Margin %", [Profit Margin %]
+)
+
+SubCategory Revenue = SUMMARIZE(
+    Dim_Product,
+    Dim_Product[Category],
+    Dim_Product[SubCategory],
+    "Revenue", [Total Revenue],
+    "Profit", [Total Profit],
+    "Units Sold", [Total Units Sold],
+    "Margin %", [Profit Margin %]
+)
+
+-- Top/Bottom Performers
+Top 10 Products by Revenue = TOPN(10, VALUES(Dim_Product[ProductName]), [Total Revenue])
+
+Bottom 10 Products by Revenue = TOPN(10, VALUES(Dim_Product[ProductName]), [Total Revenue], ASC)
+
+-- Product Price Analysis
+Avg Selling Price = AVERAGEX(Fact_Sales, Fact_Sales[UnitPrice] * (1 - Fact_Sales[Discount]))
+
+Price Elasticity Index = DIVIDE([Total Units Sold], [Avg Selling Price], 0)

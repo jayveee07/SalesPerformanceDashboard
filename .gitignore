@@ -1,0 +1,15 @@
+# Large data files — keep data/ for portfolio but exclude bulky CSVs
+# Remove these if you want to track sample data
+*.xlsx
+*.xls
+*.abf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env

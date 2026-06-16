@@ -1,0 +1,201 @@
+ProductID,ProductName,Category,SubCategory,Brand,UnitPrice,CostPrice
+1,ReadWell Electronics Laptops #1,Electronics,Laptops,ReadWell,497.33,301.72
+2,StyleCo Electronics Laptops #2,Electronics,Laptops,StyleCo,445.09,262.93
+3,EcoFriendly Clothing Shoes #3,Clothing,Shoes,EcoFriendly,261.44,130.0
+4,StyleCo Clothing Kids' #4,Clothing,Kids',StyleCo,33.53,21.98
+5,Prime Books Fiction #5,Books,Fiction,Prime,30.85,14.41
+6,SportMax Electronics Laptops #6,Electronics,Laptops,SportMax,1548.41,865.08
+7,Elite Home & Garden Decor #7,Home & Garden,Decor,Elite,352.4,219.28
+8,HomeEase Books Non-Fiction #8,Books,Non-Fiction,HomeEase,19.91,10.22
+9,TechPro Electronics Smartphones #9,Electronics,Smartphones,TechPro,1612.04,1049.87
+10,Prime Clothing Shoes #10,Clothing,Shoes,Prime,194.64,114.57
+11,EcoFriendly Books Comics #11,Books,Comics,EcoFriendly,10.0,4.16
+12,HomeEase Electronics Smartphones #12,Electronics,Smartphones,HomeEase,1586.24,928.25
+13,StyleCo Books Fiction #13,Books,Fiction,StyleCo,11.59,6.4
+14,ReadWell Sports Fitness #14,Sports,Fitness,ReadWell,51.5,35.77
+15,SportMax Books Magazines #15,Books,Magazines,SportMax,43.84,17.54
+16,TechPro Home & Garden Gardening #16,Home & Garden,Gardening,TechPro,492.73,238.63
+17,StyleCo Books Fiction #17,Books,Fiction,StyleCo,12.68,8.0
+18,ReadWell Books Non-Fiction #18,Books,Non-Fiction,ReadWell,61.16,39.23
+19,Elite Home & Garden Gardening #19,Home & Garden,Gardening,Elite,64.9,39.32
+20,SportMax Clothing Accessories #20,Clothing,Accessories,SportMax,213.81,110.25
+21,ReadWell Books Non-Fiction #21,Books,Non-Fiction,ReadWell,46.97,26.56
+22,SportMax Sports Swimming #22,Sports,Swimming,SportMax,170.33,71.36
+23,Prime Electronics Laptops #23,Electronics,Laptops,Prime,1459.15,655.25
+24,ValuePlus Clothing Kids' #24,Clothing,Kids',ValuePlus,277.36,115.86
+25,StyleCo Books Fiction #25,Books,Fiction,StyleCo,19.46,10.51
+26,Prime Electronics Smartphones #26,Electronics,Smartphones,Prime,14.29,9.2
+27,HomeEase Books Comics #27,Books,Comics,HomeEase,7.69,3.92
+28,ValuePlus Electronics Headphones #28,Electronics,Headphones,ValuePlus,1010.67,470.0
+29,SportMax Books Fiction #29,Books,Fiction,SportMax,6.06,2.6
+30,Premium Books Magazines #30,Books,Magazines,Premium,23.45,10.46
+31,Elite Home & Garden Gardening #31,Home & Garden,Gardening,Elite,9.61,4.18
+32,Premium Books Non-Fiction #32,Books,Non-Fiction,Premium,31.45,14.32
+33,EcoFriendly Books Educational #33,Books,Educational,EcoFriendly,45.7,33.19
+34,ReadWell Electronics Smartphones #34,Electronics,Smartphones,ReadWell,239.7,156.09
+35,Premium Clothing Kids' #35,Clothing,Kids',Premium,272.07,135.18
+36,HomeEase Electronics Tablets #36,Electronics,Tablets,HomeEase,1277.86,515.47
+37,Premium Electronics Smartphones #37,Electronics,Smartphones,Premium,81.7,43.11
+38,SportMax Electronics Tablets #38,Electronics,Tablets,SportMax,1367.31,1012.96
+39,HomeEase Clothing Women's #39,Clothing,Women's,HomeEase,244.18,126.06
+40,ReadWell Sports Outdoor #40,Sports,Outdoor,ReadWell,25.1,11.79
+41,ReadWell Sports Team Sports #41,Sports,Team Sports,ReadWell,267.41,133.04
+42,Elite Electronics Tablets #42,Electronics,Tablets,Elite,1286.55,566.56
+43,EcoFriendly Home & Garden Decor #43,Home & Garden,Decor,EcoFriendly,58.66,29.9
+44,StyleCo Books Magazines #44,Books,Magazines,StyleCo,3.13,2.27
+45,Elite Books Non-Fiction #45,Books,Non-Fiction,Elite,54.08,23.99
+46,ReadWell Home & Garden Tools #46,Home & Garden,Tools,ReadWell,350.12,221.53
+47,EcoFriendly Sports Outdoor #47,Sports,Outdoor,EcoFriendly,128.51,86.75
+48,ValuePlus Books Educational #48,Books,Educational,ValuePlus,76.91,50.57
+49,Premium Electronics Tablets #49,Electronics,Tablets,Premium,1331.07,677.04
+50,TechPro Clothing Women's #50,Clothing,Women's,TechPro,295.26,209.68
+51,Prime Books Non-Fiction #51,Books,Non-Fiction,Prime,60.82,40.72
+52,SportMax Electronics Accessories #52,Electronics,Accessories,SportMax,360.01,250.9
+53,ValuePlus Sports Outdoor #53,Sports,Outdoor,ValuePlus,380.52,233.8
+54,Premium Books Comics #54,Books,Comics,Premium,60.89,42.25
+55,ValuePlus Home & Garden Tools #55,Home & Garden,Tools,ValuePlus,43.35,22.19
+56,HomeEase Books Fiction #56,Books,Fiction,HomeEase,34.94,18.02
+57,TechPro Sports Swimming #57,Sports,Swimming,TechPro,237.79,166.42
+58,ValuePlus Books Comics #58,Books,Comics,ValuePlus,76.41,41.77
+59,SportMax Books Magazines #59,Books,Magazines,SportMax,54.5,37.03
+60,HomeEase Clothing Shoes #60,Clothing,Shoes,HomeEase,162.57,69.8
+61,ValuePlus Sports Outdoor #61,Sports,Outdoor,ValuePlus,187.33,132.61
+62,ReadWell Home & Garden Gardening #62,Home & Garden,Gardening,ReadWell,375.77,179.8
+63,TechPro Electronics Laptops #63,Electronics,Laptops,TechPro,1899.73,1205.02
+64,ValuePlus Books Non-Fiction #64,Books,Non-Fiction,ValuePlus,60.59,26.66
+65,StyleCo Clothing Kids' #65,Clothing,Kids',StyleCo,279.02,203.55
+66,EcoFriendly Clothing Men's #66,Clothing,Men's,EcoFriendly,190.04,115.95
+67,TechPro Electronics Headphones #67,Electronics,Headphones,TechPro,700.94,488.8
+68,Prime Sports Fitness #68,Sports,Fitness,Prime,285.85,187.75
+69,Premium Home & Garden Tools #69,Home & Garden,Tools,Premium,413.74,201.05
+70,ValuePlus Electronics Tablets #70,Electronics,Tablets,ValuePlus,495.29,345.63
+71,SportMax Clothing Shoes #71,Clothing,Shoes,SportMax,81.21,48.28
+72,StyleCo Books Non-Fiction #72,Books,Non-Fiction,StyleCo,39.66,25.74
+73,StyleCo Sports Fitness #73,Sports,Fitness,StyleCo,268.94,159.68
+74,Premium Home & Garden Gardening #74,Home & Garden,Gardening,Premium,139.1,65.02
+75,HomeEase Electronics Headphones #75,Electronics,Headphones,HomeEase,391.17,238.17
+76,ReadWell Electronics Smartphones #76,Electronics,Smartphones,ReadWell,462.69,342.86
+77,HomeEase Books Educational #77,Books,Educational,HomeEase,24.89,14.13
+78,TechPro Home & Garden Decor #78,Home & Garden,Decor,TechPro,61.47,37.0
+79,HomeEase Electronics Smartphones #79,Electronics,Smartphones,HomeEase,1624.17,886.25
+80,SportMax Books Magazines #80,Books,Magazines,SportMax,48.32,26.58
+81,TechPro Books Magazines #81,Books,Magazines,TechPro,19.25,12.15
+82,HomeEase Clothing Women's #82,Clothing,Women's,HomeEase,51.18,21.06
+83,ValuePlus Home & Garden Kitchen #83,Home & Garden,Kitchen,ValuePlus,135.95,92.63
+84,StyleCo Clothing Shoes #84,Clothing,Shoes,StyleCo,196.05,89.81
+85,EcoFriendly Home & Garden Tools #85,Home & Garden,Tools,EcoFriendly,237.01,117.39
+86,ValuePlus Books Comics #86,Books,Comics,ValuePlus,22.28,9.62
+87,TechPro Books Magazines #87,Books,Magazines,TechPro,61.23,34.58
+88,HomeEase Sports Team Sports #88,Sports,Team Sports,HomeEase,387.93,210.62
+89,HomeEase Home & Garden Furniture #89,Home & Garden,Furniture,HomeEase,147.67,87.5
+90,Elite Sports Fitness #90,Sports,Fitness,Elite,347.32,139.07
+91,Prime Books Comics #91,Books,Comics,Prime,37.04,15.48
+92,HomeEase Home & Garden Tools #92,Home & Garden,Tools,HomeEase,350.63,214.98
+93,ReadWell Clothing Women's #93,Clothing,Women's,ReadWell,167.91,94.28
+94,ValuePlus Electronics Smartphones #94,Electronics,Smartphones,ValuePlus,1865.98,1054.8
+95,HomeEase Sports Cycling #95,Sports,Cycling,HomeEase,352.94,175.3
+96,Premium Sports Team Sports #96,Sports,Team Sports,Premium,336.62,212.4
+97,Premium Clothing Shoes #97,Clothing,Shoes,Premium,103.07,72.6
+98,Prime Clothing Accessories #98,Clothing,Accessories,Prime,233.79,159.91
+99,ValuePlus Sports Outdoor #99,Sports,Outdoor,ValuePlus,139.48,97.04
+100,ValuePlus Electronics Headphones #100,Electronics,Headphones,ValuePlus,40.54,27.31
+101,EcoFriendly Home & Garden Kitchen #101,Home & Garden,Kitchen,EcoFriendly,426.62,227.39
+102,Premium Home & Garden Gardening #102,Home & Garden,Gardening,Premium,317.42,209.93
+103,StyleCo Sports Fitness #103,Sports,Fitness,StyleCo,27.94,14.04
+104,HomeEase Home & Garden Gardening #104,Home & Garden,Gardening,HomeEase,342.49,210.06
+105,SportMax Sports Cycling #105,Sports,Cycling,SportMax,258.78,163.91
+106,Premium Sports Team Sports #106,Sports,Team Sports,Premium,239.15,131.18
+107,ReadWell Home & Garden Gardening #107,Home & Garden,Gardening,ReadWell,244.19,146.8
+108,Prime Home & Garden Furniture #108,Home & Garden,Furniture,Prime,344.47,210.9
+109,SportMax Sports Team Sports #109,Sports,Team Sports,SportMax,252.15,164.48
+110,TechPro Clothing Men's #110,Clothing,Men's,TechPro,135.04,67.97
+111,SportMax Sports Outdoor #111,Sports,Outdoor,SportMax,217.03,149.9
+112,ReadWell Home & Garden Gardening #112,Home & Garden,Gardening,ReadWell,62.01,45.78
+113,Elite Sports Cycling #113,Sports,Cycling,Elite,58.2,38.54
+114,Prime Home & Garden Tools #114,Home & Garden,Tools,Prime,58.63,41.6
+115,EcoFriendly Books Educational #115,Books,Educational,EcoFriendly,26.27,14.26
+116,TechPro Clothing Men's #116,Clothing,Men's,TechPro,150.32,84.0
+117,EcoFriendly Books Comics #117,Books,Comics,EcoFriendly,40.68,22.08
+118,Elite Home & Garden Furniture #118,Home & Garden,Furniture,Elite,121.88,64.42
+119,Prime Home & Garden Furniture #119,Home & Garden,Furniture,Prime,474.76,225.15
+120,TechPro Books Fiction #120,Books,Fiction,TechPro,8.28,5.53
+121,SportMax Clothing Accessories #121,Clothing,Accessories,SportMax,73.73,36.65
+122,Premium Clothing Women's #122,Clothing,Women's,Premium,56.48,38.21
+123,Elite Clothing Accessories #123,Clothing,Accessories,Elite,83.28,35.17
+124,Premium Sports Team Sports #124,Sports,Team Sports,Premium,249.89,179.44
+125,ValuePlus Books Educational #125,Books,Educational,ValuePlus,35.82,15.68
+126,StyleCo Sports Fitness #126,Sports,Fitness,StyleCo,253.48,164.58
+127,Premium Sports Cycling #127,Sports,Cycling,Premium,319.31,200.89
+128,Prime Books Non-Fiction #128,Books,Non-Fiction,Prime,35.03,15.18
+129,ReadWell Sports Team Sports #129,Sports,Team Sports,ReadWell,36.18,15.65
+130,HomeEase Electronics Tablets #130,Electronics,Tablets,HomeEase,1117.18,585.13
+131,ReadWell Sports Fitness #131,Sports,Fitness,ReadWell,92.97,44.48
+132,Premium Electronics Tablets #132,Electronics,Tablets,Premium,741.45,549.48
+133,Premium Books Magazines #133,Books,Magazines,Premium,16.89,10.91
+134,Elite Home & Garden Kitchen #134,Home & Garden,Kitchen,Elite,285.33,177.36
+135,Premium Electronics Laptops #135,Electronics,Laptops,Premium,438.11,294.37
+136,StyleCo Books Magazines #136,Books,Magazines,StyleCo,9.28,5.15
+137,EcoFriendly Sports Swimming #137,Sports,Swimming,EcoFriendly,54.39,27.15
+138,Premium Books Comics #138,Books,Comics,Premium,3.59,1.82
+139,ReadWell Clothing Women's #139,Clothing,Women's,ReadWell,40.4,23.69
+140,Premium Clothing Accessories #140,Clothing,Accessories,Premium,242.83,98.72
+141,EcoFriendly Electronics Tablets #141,Electronics,Tablets,EcoFriendly,864.28,637.98
+142,ValuePlus Clothing Accessories #142,Clothing,Accessories,ValuePlus,276.33,167.49
+143,Prime Books Fiction #143,Books,Fiction,Prime,8.88,5.52
+144,SportMax Books Magazines #144,Books,Magazines,SportMax,65.76,31.74
+145,SportMax Clothing Kids' #145,Clothing,Kids',SportMax,50.1,31.05
+146,EcoFriendly Sports Cycling #146,Sports,Cycling,EcoFriendly,257.77,181.08
+147,ValuePlus Home & Garden Decor #147,Home & Garden,Decor,ValuePlus,154.9,89.46
+148,ValuePlus Home & Garden Gardening #148,Home & Garden,Gardening,ValuePlus,147.1,63.49
+149,Prime Books Magazines #149,Books,Magazines,Prime,37.63,25.72
+150,EcoFriendly Clothing Kids' #150,Clothing,Kids',EcoFriendly,49.5,25.75
+151,HomeEase Electronics Headphones #151,Electronics,Headphones,HomeEase,87.89,46.35
+152,Prime Home & Garden Gardening #152,Home & Garden,Gardening,Prime,30.92,15.94
+153,ReadWell Books Comics #153,Books,Comics,ReadWell,14.58,6.25
+154,ReadWell Clothing Kids' #154,Clothing,Kids',ReadWell,211.05,107.29
+155,HomeEase Sports Team Sports #155,Sports,Team Sports,HomeEase,277.31,173.63
+156,Elite Sports Cycling #156,Sports,Cycling,Elite,143.28,66.94
+157,StyleCo Clothing Women's #157,Clothing,Women's,StyleCo,237.5,138.77
+158,HomeEase Home & Garden Tools #158,Home & Garden,Tools,HomeEase,94.52,67.67
+159,Prime Sports Fitness #159,Sports,Fitness,Prime,248.13,167.32
+160,SportMax Clothing Accessories #160,Clothing,Accessories,SportMax,243.54,178.15
+161,ReadWell Sports Swimming #161,Sports,Swimming,ReadWell,73.2,44.77
+162,ValuePlus Home & Garden Furniture #162,Home & Garden,Furniture,ValuePlus,55.78,27.88
+163,ValuePlus Clothing Kids' #163,Clothing,Kids',ValuePlus,48.47,27.04
+164,Prime Home & Garden Furniture #164,Home & Garden,Furniture,Prime,121.71,49.88
+165,HomeEase Electronics Tablets #165,Electronics,Tablets,HomeEase,283.82,183.62
+166,TechPro Sports Cycling #166,Sports,Cycling,TechPro,68.31,41.88
+167,ReadWell Sports Fitness #167,Sports,Fitness,ReadWell,259.19,109.37
+168,Premium Sports Cycling #168,Sports,Cycling,Premium,65.99,40.6
+169,Prime Clothing Accessories #169,Clothing,Accessories,Prime,202.12,119.34
+170,TechPro Books Magazines #170,Books,Magazines,TechPro,22.53,9.14
+171,SportMax Electronics Tablets #171,Electronics,Tablets,SportMax,1468.55,610.21
+172,HomeEase Books Educational #172,Books,Educational,HomeEase,17.04,7.62
+173,ReadWell Sports Fitness #173,Sports,Fitness,ReadWell,133.08,71.78
+174,ReadWell Books Comics #174,Books,Comics,ReadWell,6.68,4.21
+175,Elite Home & Garden Furniture #175,Home & Garden,Furniture,Elite,222.67,103.63
+176,Premium Sports Team Sports #176,Sports,Team Sports,Premium,177.94,82.41
+177,StyleCo Home & Garden Kitchen #177,Home & Garden,Kitchen,StyleCo,156.72,100.52
+178,TechPro Home & Garden Gardening #178,Home & Garden,Gardening,TechPro,309.35,209.44
+179,Prime Electronics Laptops #179,Electronics,Laptops,Prime,732.99,449.07
+180,HomeEase Sports Fitness #180,Sports,Fitness,HomeEase,159.31,97.47
+181,Elite Sports Team Sports #181,Sports,Team Sports,Elite,153.11,76.18
+182,HomeEase Electronics Laptops #182,Electronics,Laptops,HomeEase,1003.1,557.92
+183,ValuePlus Books Educational #183,Books,Educational,ValuePlus,57.93,43.39
+184,StyleCo Home & Garden Kitchen #184,Home & Garden,Kitchen,StyleCo,153.48,99.01
+185,Premium Clothing Kids' #185,Clothing,Kids',Premium,295.61,155.59
+186,ValuePlus Books Educational #186,Books,Educational,ValuePlus,26.82,20.11
+187,Prime Sports Cycling #187,Sports,Cycling,Prime,389.23,216.99
+188,HomeEase Books Educational #188,Books,Educational,HomeEase,77.4,42.68
+189,Premium Electronics Laptops #189,Electronics,Laptops,Premium,314.5,229.37
+190,ReadWell Home & Garden Furniture #190,Home & Garden,Furniture,ReadWell,140.85,60.95
+191,EcoFriendly Clothing Accessories #191,Clothing,Accessories,EcoFriendly,199.33,119.05
+192,TechPro Electronics Laptops #192,Electronics,Laptops,TechPro,1897.61,1169.57
+193,Premium Electronics Accessories #193,Electronics,Accessories,Premium,586.45,295.63
+194,HomeEase Electronics Laptops #194,Electronics,Laptops,HomeEase,884.81,576.39
+195,HomeEase Home & Garden Gardening #195,Home & Garden,Gardening,HomeEase,57.56,32.08
+196,TechPro Clothing Men's #196,Clothing,Men's,TechPro,118.32,53.94
+197,Elite Home & Garden Tools #197,Home & Garden,Tools,Elite,498.0,285.89
+198,Premium Electronics Accessories #198,Electronics,Accessories,Premium,919.89,560.33
+199,Premium Sports Team Sports #199,Sports,Team Sports,Premium,113.14,61.23
+200,TechPro Electronics Accessories #200,Electronics,Accessories,TechPro,1144.86,764.24

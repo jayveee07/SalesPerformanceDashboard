@@ -1,0 +1,35 @@
+// ============================================================
+// Executive Summary Page Measures
+// ============================================================
+
+-- KPI Cards
+KPI Revenue = FORMAT([Total Revenue], "$#,##0,,.0M")
+
+KPI Profit = FORMAT([Total Profit], "$#,##0,,.0M")
+
+KPI Profit Margin = FORMAT([Profit Margin %], "0.0%")
+
+KPI Total Orders = FORMAT([Total Orders], "#,##0")
+
+KPI Avg Order Value = FORMAT([Avg Order Value], "$#,##0.00")
+
+KPI Revenue YoY = [Revenue YoY %]
+
+KPI Profit YoY = [Profit YoY %]
+
+-- Revenue Trend (Line Chart)
+Revenue Trend = SUMMARIZE(
+    Dim_Date,
+    Dim_Date[Year],
+    Dim_Date[Month],
+    Dim_Date[MonthName],
+    "Revenue", [Total Revenue],
+    "Profit", [Total Profit],
+    "Orders", [Total Orders]
+)
+
+-- Top 5 Products by Revenue
+Top 5 Products = TOPN(5, VALUES(Dim_Product[ProductName]), [Total Revenue])
+
+-- Revenue by Category (Donut/Pie)
+Category Revenue Share = DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALL(Dim_Product)))

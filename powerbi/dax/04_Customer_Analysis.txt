@@ -1,0 +1,91 @@
+// ============================================================
+// Customer Analysis Page Measures
+// ============================================================
+
+-- Customer KPIs
+Total Customers = DISTINCTCOUNT(Fact_Sales[CustomerID])
+
+New Customers =
+CALCULATE(
+    DISTINCTCOUNT(Fact_Sales[CustomerID]),
+    Fact_Sales[OrderDateKey] >= CONVERT(INTEGER, FORMAT(DATEADD(YEAR, -1, TODAY()), "yyyyMMdd"))
+)
+
+Repeat Customers =
+CALCULATE(
+    DISTINCTCOUNT(Fact_Sales[CustomerID]),
+    Fact_Sales[OrderDateKey] < CONVERT(INTEGER, FORMAT(DATEADD(YEAR, -1, TODAY()), "yyyyMMdd"))
+)
+
+Repeat Purchase Rate = DIVIDE([Repeat Customers], [Total Customers], 0)
+
+Customer Lifetime Value = DIVIDE([Total Revenue], [Total Customers], 0)
+
+-- Customer Segmentation
+Customer Segment = SWITCH(
+    TRUE(),
+    [Total Orders] >= 10, "VIP",
+    [Total Orders] >= 5,  "Loyal",
+    [Total Orders] >= 2,  "Regular",
+    "New"
+)
+
+Segment Revenue = SUMMARIZE(
+    Dim_Customer,
+    "Segment", [Customer Segment],
+    "Customers", COUNTROWS(Dim_Customer),
+    "Revenue", [Total Revenue],
+    "Orders", [Total Orders],
+    "Avg Order Value", [Avg Order Value]
+)
+
+-- RFM Analysis
+Recency Score = SWITCH(
+    TRUE(),
+    [Days Since Last Order] <= 30,  5,
+    [Days Since Last Order] <= 60,  4,
+    [Days Since Last Order] <= 90,  3,
+    [Days Since Last Order] <= 180, 2,
+    1
+)
+
+Frequency Score = SWITCH(
+    TRUE(),
+    [Total Orders] >= 20, 5,
+    [Total Orders] >= 10, 4,
+    [Total Orders] >= 5,  3,
+    [Total Orders] >= 2,  2,
+    1
+)
+
+Monetary Score = SWITCH(
+    TRUE(),
+    [Total Revenue] >= PERCENTILEX.INC(ALL(Dim_Customer), [Total Revenue], 0.8), 5,
+    [Total Revenue] >= PERCENTILEX.INC(ALL(Dim_Customer), [Total Revenue], 0.6), 4,
+    [Total Revenue] >= PERCENTILEX.INC(ALL(Dim_Customer), [Total Revenue], 0.4), 3,
+    [Total Revenue] >= PERCENTILEX.INC(ALL(Dim_Customer), [Total Revenue], 0.2), 2,
+    1
+)
+
+RFM Score = [Recency Score] * 100 + [Frequency Score] * 10 + [Monetary Score]
+
+Customer Tier = SWITCH(
+    TRUE(),
+    [RFM Score] >= 400, "Platinum",
+    [RFM Score] >= 300, "Gold",
+    [RFM Score] >= 200, "Silver",
+    "Bronze"
+)
+
+-- Top Customers
+Top 10 Customers by Revenue = TOPN(10, VALUES(Dim_Customer[CustomerID]), [Total Revenue])
+
+-- Days Since Last Order
+Days Since Last Order =
+VAR LastOrder =
+    CALCULATE(MAX(Fact_Sales[OrderDateKey]), ALL(Dim_Date))
+RETURN
+    DATEDIFF(LastOrder, TODAY(), DAY)
+
+-- Churn Risk
+Churn Risk = IF([Days Since Last Order] > 180, "High", IF([Days Since Last Order] > 90, "Medium", "Low"))

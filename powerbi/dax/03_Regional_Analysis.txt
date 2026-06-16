@@ -1,0 +1,59 @@
+// ============================================================
+// Regional Analysis Page Measures
+// ============================================================
+
+-- Regional KPIs
+Total Stores = COUNTROWS(Dim_Store)
+
+Active Stores = CALCULATE([Total Stores], Dim_Store[IsActive] = 1)
+
+Revenue per Store = DIVIDE([Total Revenue], [Active Stores])
+
+-- Region Performance
+Regional Revenue = SUMMARIZE(
+    Dim_Store,
+    Dim_Store[Region],
+    "Revenue", [Total Revenue],
+    "Profit", [Total Profit],
+    "Orders", [Total Orders],
+    "Customers", [Total Customers],
+    "Stores", COUNTROWS(Dim_Store),
+    "Revenue per Store", [Revenue per Store],
+    "Margin %", [Profit Margin %]
+)
+
+Regional Revenue Share = DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALL(Dim_Store[Region])))
+
+-- Map-ready data
+Sales by State = SUMMARIZE(
+    Dim_Store,
+    Dim_Store[State],
+    Dim_Store[Region],
+    "Revenue", [Total Revenue],
+    "Profit", [Total Profit],
+    "Orders", [Total Orders],
+    "Customers", [Total Customers]
+)
+
+-- Store Performance
+Store Ranking = RANKX(ALL(Dim_Store), [Total Revenue], , DESC, Dense)
+
+Top 5 Stores = TOPN(5, VALUES(Dim_Store[StoreName]), [Total Revenue])
+
+Store Performance Matrix =
+    SWITCH(
+        TRUE(),
+        [Total Revenue] > AVERAGE(Dim_Store[TotalRevenue]) && [Profit Margin %] > 0.15, "Star",
+        [Total Revenue] > AVERAGE(Dim_Store[TotalRevenue]), "Cash Cow",
+        [Profit Margin %] > 0.15, "Rising",
+        "Underperforming"
+    )
+
+-- Regional Trend
+Regional Monthly Trend = SUMMARIZE(
+    Dim_Date,
+    Dim_Date[Year],
+    Dim_Date[MonthName],
+    Dim_Store[Region],
+    "Revenue", [Total Revenue]
+)
